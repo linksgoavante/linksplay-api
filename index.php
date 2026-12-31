@@ -188,10 +188,9 @@ $total = count($clientes);
 $ativos = count(array_filter($clientes, static fn($c) => (int) $c['ativo'] === 1));
 
 $servidores = [
-    'http://tecno1.ink:8880' => 'Freevis',
-    'http://canal231.com' => 'Canal 231',
+    'http://desvany.online:8880' => 'Freevis',
     'http://desbrave.shop' => 'Desbrave',
-    'http://desbravi.top' => 'Desbravi',
+    'http://desvany.site' => 'Desbravi',
     'http://nanoignite.click' => 'Nano Ignite',
 ];
 ?>
