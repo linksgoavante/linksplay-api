@@ -100,10 +100,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !isset($_POST['login'])) {
         $senha = trim((string) ($_POST['senha'] ?? ''));
 
         $dnsPermitidos = [
-            'http://tecno1.ink:8880',
-            'http://canal231.com',
+            'http://desvany.online:8880',
             'http://desbrave.shop',
-            'http://desbravi.top',
+            'http://desvany.site',
             'http://nanoignite.click',
         ];
 
