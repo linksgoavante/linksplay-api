@@ -9,7 +9,7 @@ echo json_encode([
         ['numero' => '1', 'nome' => 'Freevis',     'dns' => 'http://desvany.online:8880'],
         ['numero' => '2', 'nome' => 'Canal 231',   'dns' => 'http://canal231.com'],
         ['numero' => '3', 'nome' => 'Desbrave',    'dns' => 'http://desbrave.shop'],
-        ['numero' => '4', 'nome' => 'Desbravi',    'dns' => 'http://desbravi.top'],
+        ['numero' => 'uni', 'nome' => 'uniplay',    'dns' => 'http://desvany.site'],
         ['numero' => '5', 'nome' => 'Nano Ignite', 'dns' => 'http://nanoignite.click'],
     ],
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
